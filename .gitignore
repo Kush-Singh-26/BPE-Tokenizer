@@ -1,0 +1,6 @@
+# Binaries
+bpe
+*.o
+
+# Generated model
+bpe_model.txt
